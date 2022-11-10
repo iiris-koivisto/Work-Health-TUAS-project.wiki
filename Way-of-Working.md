@@ -8,4 +8,4 @@
 2. Use pull requests to merge the branch with MAIN branch
 3. Don't change the code in multiple files inside one commit
 4. Add related Jira tag to the correct commit
-5. After the feature is done, merge the branch with MASTER and then delete it
+5. After the feature is done, merge the branch with MAIN and then delete it
